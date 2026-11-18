@@ -13,6 +13,10 @@
 Yiwei Li, Ning An, Zheyi Lu, Yuchen Wang, Bing Chang, Teng Tan, Xuhan Guo, Xizhen Xu, Jun He, Handing Xia, Zhaohui Wu, Yikai Su, Yuan Liu, Yunjiang Rao, Giancarlo Soavi, Baicheng Yao. "Nonlinear co-generation of graphene plasmons for optoelectronic logic operations." *Nature Communications* 2022; 13: 3138.
 DOI: [10.1038/s41467-022-30901-8](https://doi.org/10.1038/s41467-022-30901-8) · Europe PMC: [PMC9170737](https://europepmc.org/article/PMC/PMC9170737)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The Source Data workbook (`41467_2022_30901_MOESM5_ESM.xlsx`, listed as "Source Data" in the article's supplementary information) has one sheet per figure panel. The sheets "Fig 3b", "Fig 3c" and "Fig 3d" are each 201 rows × 31 columns of numbers between about 2e-6 and 0.31, with no header row and no axis, unit or label columns (the first data row is data, not a header). `Nature-Communications-2022-PMC9170737-10.1038--s41467-022-30901-8-graphene-plasmon-source-data.csv` transcribes them with columns `col01`–`col31`.
@@ -284,7 +288,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "We acknowledge support from the National Science Foundation of China (61975025, 51991340, U2130106), the Key project of Zhejiang Laboratory (2020KFY00562) and the National Key Research and Development Program (2021YFB2800602, 2021YFA1200503). This work was also supported by the European Union’s Horizon 2020 research and innovation program under Grant Agreement GrapheneCore3 881603. G.S. acknowledges the German Research Foundation DFG (CRC 1375 NOA project B5) and the Daimler und Benz foundation for financial support."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
